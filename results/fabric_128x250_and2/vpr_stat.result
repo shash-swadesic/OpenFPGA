@@ -1,0 +1,13 @@
+[RESULTS]
+clb_blocks = 1
+io_blocks = 3
+total_routing_area = 4.05742e+07
+total_logic_block_area = 53894
+total_wire_length = 15
+packing_time = 0.01
+placement_time = 9.15
+routing_time = 0.02
+average_net_length = 5.00000
+critical_path = 1.05036e-09
+total_routing_time = 0.02
+

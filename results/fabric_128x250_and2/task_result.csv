@@ -1,0 +1,2 @@
+name,TotalRunTime,average_net_length,clb_blocks,critical_path,io_blocks,packing_time,placement_time,routing_time,total_logic_block_area,total_routing_area,total_routing_time,total_wire_length
+00_and2_MIN_ROUTE_CHAN_WIDTH,229,5.00000,1,1.05036e-09,3,0.01,9.15,0.02,53894,4.05742e+07,0.02,15
